@@ -7,7 +7,7 @@ function hitungDanSimpan(nama, tugas, ujian) {
   // Hitung Nilai Akhir (contoh: 40% tugas + 60% ujian)
   var nilaiAkhir = (0.4 * tugas) + (0.6 * ujian);
   
-  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("Data_Nilai");
+  var sheet = SpreadsheetApp.getActiveSpreadsheet("1H78RiQr8fVse1qwZyMzd2YXPqyj_ZD5Z0tCiaV0tQuk").getSheetByName("Data_Nilai");
   var date = new Date();
   
   // Tambahkan data ke baris baru
